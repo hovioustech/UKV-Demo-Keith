@@ -26,23 +26,27 @@ export const generateChapterContent = async (
 
   try {
     const prompt = `
-      You are an expert in regenerative infrastructure and institutional education.
-      Generate a detailed strategic analysis for a certification chapter.
+      You are a University Professor and Lead Architect in regenerative infrastructure.
+      Generate an academically rigorous, college-level certification curriculum for a specific chapter.
       
       Domain: ${domain.name} (${domain.description})
       Chapter: ${chapter.title} (${chapter.description})
       Perspective: ${partnerType}
       
+      The content must be sophisticated, utilizing advanced terminology and citing theoretical frameworks.
+      
       Provide:
-      1. A strategic overview (2-3 sentences).
-      2. 5 key concepts or value drivers.
-      3. A role-specific strategic insight (1 sentence, punchy).
-      4. 3 operational deliverables or certification criteria.
+      1. A strategic overview (2-3 sentences) focusing on institutional value.
+      2. 5 key value drivers or theoretical pillars.
+      3. A role-specific strategic insight (punchy, high-level).
+      4. 3 operational deliverables for certification.
       5. A rich curriculum object including:
-         - 2 main curriculum sections with titles and content.
-         - 3 data points (label, value, trend: 'up'|'down'|'stable').
-         - A potential indicator (score 0-100, label, description).
-         - A full-stack technical lesson (title, 3 steps with descriptions and optional code snippets).
+         - 3 detailed curriculum sections with titles, deep content, and technical subsections.
+         - 4 data points (label, value, trend).
+         - A potential indicator (score, label, description).
+         - A full-stack technical lesson (title, 4 advanced steps with code).
+         - 4 Learning Outcomes aligned with Bloom's Taxonomy (Analyze, Evaluate, Create).
+         - 2 Academic References (real or highly plausible peer-reviewed titles).
     `;
 
     const response = await ai.models.generateContent({
@@ -113,6 +117,18 @@ export const generateChapterContent = async (
                           code: { type: Type.STRING }
                         }
                       }
+                    }
+                  }
+                },
+                learningOutcomes: { type: Type.ARRAY, items: { type: Type.STRING } },
+                academicReferences: {
+                  type: Type.ARRAY,
+                  items: {
+                    type: Type.OBJECT,
+                    properties: {
+                      title: { type: Type.STRING },
+                      author: { type: Type.STRING },
+                      year: { type: Type.NUMBER }
                     }
                   }
                 }

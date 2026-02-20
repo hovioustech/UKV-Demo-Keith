@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Domain, Chapter, PartnerType, GeneratedContent, RichCurriculum } from '../types';
 import { generateChapterContent } from '../services/geminiService';
-import { Loader2, ArrowLeft, Award, BookOpen, AlertCircle, Sparkles, CheckCircle2, Circle, Briefcase, FileText, TrendingUp, TrendingDown, Minus, Code, Zap, BarChart3, ChevronRight, Terminal, Database, Globe } from 'lucide-react';
+import { Loader2, ArrowLeft, Award, BookOpen, AlertCircle, Sparkles, CheckCircle2, Circle, Briefcase, FileText, TrendingUp, TrendingDown, Minus, Code, Zap, BarChart3, ChevronRight, Terminal, Database, Globe, Target } from 'lucide-react';
 
 interface ChapterViewProps {
   domain: Domain;
@@ -237,6 +237,36 @@ const ChapterView: React.FC<ChapterViewProps> = ({ domain, chapter, partnerRole,
                               <code>{step.code}</code>
                             </div>
                           )}
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="bg-vault-highlight p-6 rounded-2xl border border-vault-accent/20">
+                    <h4 className="font-bold text-vault-text mb-4 flex items-center">
+                      <Target className="w-5 h-5 mr-2 text-vault-accent" />
+                      Learning Outcomes
+                    </h4>
+                    <ul className="space-y-3">
+                      {content.richCurriculum.learningOutcomes?.map((outcome, idx) => (
+                        <li key={idx} className="text-xs text-slate-600 flex items-start">
+                          <div className="w-1.5 h-1.5 rounded-full bg-vault-accent mr-2 mt-1.5 flex-shrink-0" />
+                          {outcome}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <div className="bg-white p-6 rounded-2xl border border-vault-border shadow-sm">
+                    <h4 className="font-bold text-vault-text mb-4 flex items-center">
+                      <FileText className="w-5 h-5 mr-2 text-slate-400" />
+                      Academic References
+                    </h4>
+                    <div className="space-y-4">
+                      {content.richCurriculum.academicReferences?.map((ref, idx) => (
+                        <div key={idx} className="text-[10px] leading-relaxed">
+                          <p className="font-bold text-vault-text italic">"{ref.title}"</p>
+                          <p className="text-vault-muted">{ref.author} ({ref.year})</p>
                         </div>
                       ))}
                     </div>

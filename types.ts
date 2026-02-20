@@ -47,6 +47,8 @@ export interface RichCurriculum {
     title: string;
     steps: { title: string; description: string; code?: string }[];
   };
+  learningOutcomes: string[];
+  academicReferences: { title: string; author: string; year: number }[];
 }
 
 export interface GeneratedContent {

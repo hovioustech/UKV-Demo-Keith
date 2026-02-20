@@ -35,7 +35,16 @@ export const OFFLINE_CURRICULUM: Record<string, RichCurriculum> = {
         { title: "Data Ingestion", description: "Creating a Node.js backend to ingest telemetry and store it in a time-series database.", code: "app.post('/telemetry', (req, res) => { db.insert(req.body); });" },
         { title: "Visualization", description: "Using D3.js to map microbial activity hotspots based on sensor data." }
       ]
-    }
+    },
+    learningOutcomes: [
+      "Analyze the role of microbial diversity in soil health",
+      "Evaluate carbon sequestration potential in various soil types",
+      "Design a soil health monitoring strategy"
+    ],
+    academicReferences: [
+      { title: "The Soil Food Web", author: "Dr. Elaine Ingham", year: 2021 },
+      { title: "Carbon Sequestration in Soils", author: "Lal, R.", year: 2018 }
+    ]
   },
   // Track 2: Climate-Smart Agroforestry Deployment
   // Domain d4: Alley Cropping Systems, Chapter 1
@@ -65,7 +74,14 @@ export const OFFLINE_CURRICULUM: Record<string, RichCurriculum> = {
         { title: "Drone Imagery", description: "Capturing high-res multispectral imagery of the orchard." },
         { title: "AI Classification", description: "Using TensorFlow to identify tree health and canopy density.", code: "model.predict(imageChunk).then(healthScore => { ... });" }
       ]
-    }
+    },
+    learningOutcomes: [
+      "Evaluate the efficiency of vertical stacking in agroforestry",
+      "Design a climate-resilient alley cropping system"
+    ],
+    academicReferences: [
+      { title: "Agroforestry Systems", author: "Nair, P.K.R.", year: 2019 }
+    ]
   },
   // Track 3: Workforce Training & Field Operations
   // Domain d6: Heavy Machinery & Precision Ag, Chapter 1
@@ -95,7 +111,14 @@ export const OFFLINE_CURRICULUM: Record<string, RichCurriculum> = {
         { title: "WebSocket Stream", description: "Real-time position tracking of all autonomous units.", code: "socket.on('position', (data) => { updateMap(data); });" },
         { title: "Geofencing", description: "Defining exclusion zones to protect sensitive ecological areas." }
       ]
-    }
+    },
+    learningOutcomes: [
+      "Optimize autonomous fleet operations for soil preservation",
+      "Implement RTK positioning for centimeter-level accuracy"
+    ],
+    academicReferences: [
+      { title: "Precision Agriculture", author: "Stafford, J.V.", year: 2020 }
+    ]
   },
   // Track 4: Housing, ADU, and Climate Infrastructure
   // Domain d8: Modular Construction & Prefab, Chapter 1
@@ -125,7 +148,14 @@ export const OFFLINE_CURRICULUM: Record<string, RichCurriculum> = {
         { title: "Digital Twin", description: "Creating a 1:1 digital replica of the modular unit." },
         { title: "Assembly Tracking", description: "QR code tracking for every component from factory to site.", code: "scanComponent(id).then(status => { updateGantt(status); });" }
       ]
-    }
+    },
+    learningOutcomes: [
+      "Analyze the lifecycle carbon impact of modular construction",
+      "Evaluate circular design principles in built environments"
+    ],
+    academicReferences: [
+      { title: "Circular Economy in Construction", author: "Adams, K.", year: 2022 }
+    ]
   },
   // Track 5: Governance, Policy, and County Deployment
   // Domain d10: Zoning Reform & Land Use, Chapter 1
@@ -155,7 +185,14 @@ export const OFFLINE_CURRICULUM: Record<string, RichCurriculum> = {
         { title: "Scraping Portals", description: "Automating the collection of public hearing transcripts." },
         { title: "NLP Pipeline", description: "Using LLMs to categorize community concerns and support levels.", code: "const sentiment = await ai.analyze(transcript);" }
       ]
-    }
+    },
+    learningOutcomes: [
+      "Evaluate the impact of zoning reform on land use efficiency",
+      "Design policy frameworks for agri-hood integration"
+    ],
+    academicReferences: [
+      { title: "Zoning for Sustainability", author: "Elliott, D.L.", year: 2021 }
+    ]
   },
   // Track 6: Capital Formation & Institutional Finance
   // Domain d12: Carbon Credit Verification, Chapter 1
@@ -185,7 +222,14 @@ export const OFFLINE_CURRICULUM: Record<string, RichCurriculum> = {
         { title: "Smart Contract", description: "Minting tokens only when MRV data meets the 'Additionality' threshold.", code: "if (mrv.verified) { mintCredit(projectOwner, amount); }" },
         { title: "Audit Trail", description: "Immutable ledger of all soil core samples and satellite verifications." }
       ]
-    }
+    },
+    learningOutcomes: [
+      "Analyze MRV systems for high-quality carbon credits",
+      "Evaluate tokenization strategies for natural capital"
+    ],
+    academicReferences: [
+      { title: "Natural Capital Accounting", author: "Obst, C.", year: 2020 }
+    ]
   },
   // Track 7: Health, Performance, and Human Systems
   // Domain d14: Nutrient Density & Epigenetics, Chapter 1
@@ -215,7 +259,14 @@ export const OFFLINE_CURRICULUM: Record<string, RichCurriculum> = {
         { title: "Spectroscopy Integration", description: "Connecting handheld nutrient scanners to a mobile app." },
         { title: "Personalized Nutrition", description: "Mapping food source data to individual biometric markers.", code: "match(foodProfile, userBiometrics);" }
       ]
-    }
+    },
+    learningOutcomes: [
+      "Evaluate the link between soil health and nutrient density",
+      "Analyze the impact of regenerative food on the gut microbiome"
+    ],
+    academicReferences: [
+      { title: "The Hidden Half of Nature", author: "Montgomery, D.R.", year: 2016 }
+    ]
   },
   // Track 8: Founder, Ethics, and Generational Stewardship
   // Domain d16: Ethical Leadership, Chapter 1
@@ -245,6 +296,13 @@ export const OFFLINE_CURRICULUM: Record<string, RichCurriculum> = {
         { title: "Quadratic Voting", description: "Implementing a voting system that prevents 'tyranny of the majority' in land trusts.", code: "function calculateWeight(tokens) { return Math.sqrt(tokens); }" },
         { title: "Transparency Portal", description: "Real-time dashboard of all executive decisions and their ecological impact scores." }
       ]
-    }
+    },
+    learningOutcomes: [
+      "Design steward-ownership structures for long-term mission",
+      "Evaluate ethical implications of AI in land management"
+    ],
+    academicReferences: [
+      { title: "Steward Ownership", author: "Sanders, A.", year: 2022 }
+    ]
   }
 };

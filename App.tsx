@@ -302,35 +302,6 @@ const App: React.FC = () => {
             {/* SUB-VIEW: MAIN DECK */}
             {pitchSubState === PitchSubState.MAIN && (
               <div className="space-y-12">
-                {/* SLIDE 0: Production Credits & Vision */}
-                <div className="bg-indigo-900 rounded-3xl p-10 text-white relative overflow-hidden shadow-2xl">
-                  <div className="absolute top-0 right-0 opacity-10 transform translate-x-1/4 -translate-y-1/4">
-                    <Globe size={300} />
-                  </div>
-                  <div className="relative z-10 flex flex-col md:flex-row items-center gap-10">
-                    <div className="flex-shrink-0">
-                      <div className="w-32 h-32 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center shadow-inner">
-                        <Layers size={64} className="text-indigo-300" />
-                      </div>
-                    </div>
-                    <div className="flex-1 text-center md:text-left">
-                      <h2 className="text-sm font-bold uppercase tracking-[0.4em] text-indigo-300 mb-2">Production Vision</h2>
-                      <h1 className="text-4xl md:text-5xl font-serif font-bold mb-4">Hovious Technologies</h1>
-                      <p className="text-lg text-indigo-100 max-w-2xl leading-relaxed mb-6">
-                        Pioneering the intersection of institutional architecture and regenerative systems. Hovious Technologies envisions a world where knowledge is a renewable, licensed asset that drives global ecological restoration.
-                      </p>
-                      <a 
-                        href="https://www.linkedin.com/in/andrewhovious" 
-                        target="_blank" 
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center px-6 py-3 bg-white text-indigo-900 rounded-xl font-bold hover:bg-indigo-50 transition-all shadow-lg group"
-                      >
-                        Andrew Hovious <ArrowUpRight size={20} className="ml-2 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
-                      </a>
-                    </div>
-                  </div>
-                </div>
-
                 {/* SLIDE 1: Title & Hero */}
                 <div className="text-center space-y-4 py-8">
                   <h1 className="text-4xl md:text-5xl font-serif font-bold text-indigo-950">Unified Knowledge Platform</h1>
@@ -1029,9 +1000,6 @@ const App: React.FC = () => {
             </div>
 
             <div className="text-center md:text-right flex-shrink-0">
-              <p className={`${appMode === AppMode.INVESTOR_PITCH ? 'text-2xl font-bold' : 'text-[10px] font-bold'} text-vault-muted uppercase tracking-[0.3em] mb-4 transition-all duration-500`}>
-                Production Envisioned by
-              </p>
               <a 
                 href="https://www.linkedin.com/in/andrewhovious" 
                 target="_blank" 
